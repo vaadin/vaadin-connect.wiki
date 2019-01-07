@@ -1,1 +1,1 @@
-Welcome to the vaadin-services wiki!
+Welcome to the Vaadin Connect wiki!
